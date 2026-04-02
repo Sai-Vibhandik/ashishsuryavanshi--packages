@@ -1,0 +1,100 @@
+@import "tailwindcss";
+* {
+  font-family: "Poppins"
+}
+
+
+/* Infinite horizontal scroll (shared) */
+@keyframes infinite-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Fast scroll (images) */
+.animate-scroll {
+  animation: infinite-scroll 18s linear infinite;
+}
+
+/* Slow scroll (logos) */
+.animate-scroll-slow {
+  animation: infinite-scroll 28s linear infinite;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE & Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+
+/* Infinite Marquee Styles */
+.infinite-marquee {
+  display: flex;
+  white-space: nowrap;
+  animation: infiniteMarquee 20s linear infinite;
+  will-change: transform;
+}
+
+.infinite-marquee-content {
+  display: flex;
+  flex-shrink: 0;
+}
+
+@keyframes infiniteMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%); /* Move by half (first set) */
+  }
+}
+
+/* Responsive animation speeds */
+@media (max-width: 640px) {
+  .infinite-marquee {
+    animation: infiniteMarquee 15s linear infinite;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .infinite-marquee {
+    animation: infiniteMarquee 35s linear infinite;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .infinite-marquee {
+    animation: infiniteMarquee 30s linear infinite;
+  }
+}
+
+@media (min-width: 1025px) {
+  .infinite-marquee {
+    animation: infiniteMarquee 25s linear infinite;
+  }
+}
+
+/* Optional: Pause on hover */
+@media (hover: hover) {
+  .infinite-marquee:hover {
+    animation-play-state: paused;
+  }
+}
+
+
+/* Hide scrollbar but allow scroll */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

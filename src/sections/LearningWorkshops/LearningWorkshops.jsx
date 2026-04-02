@@ -8,7 +8,7 @@ import Top_5 from "../../assets/Workshops/WT_5.webp";
 import Top_6 from "../../assets/Workshops/WT_6.webp";
 import Top_7 from "../../assets/Workshops/WT_7.webp";
 
-import Bottom_Img from "../../assets/Workshops/WorkShop_Bottom.webp";
+import Bottom_Img from "../../assets/Workshops/Workshop_Bottom.webp";
 
 const images = [Top_1, Top_2, Top_3, Top_4, Top_5, Top_6, Top_7];
 
